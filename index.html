@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Início - Café & Código</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header id="cabecalho">
+        <div class="container header-flex">
+            <a href="index.html" class="logo">Café & Código</a>
+            
+            <button id="btn-menu" aria-label="Abrir menu">☰</button>
+            
+            <nav id="menu-principal">
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="catalogo.html">Catálogo</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                </ul>
+            </nav>
+
+            <div class="acoes-header">
+                <button id="btn-contraste" class="btn-secundario">Alto Contraste</button>
+                <a href="carrinho.html" class="carrinho-box">
+                    🛒 Carrinho: <span id="contador-carrinho">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="carrossel-section">
+            <div class="container">
+                <div class="carrossel">
+                    <img id="carrossel-img" src="img/1.jpg" alt="Cafés Especiais Torrados na Hora">
+                    <div class="carrossel-info">
+                        <h1 id="carrossel-titulo">Cafés Especiais Torrados na Hora</h1>
+                        <p id="carrossel-desc">Grãos selecionados direto do produtor para a sua xícara.</p>
+                    </div>
+                    <div class="carrossel-controles">
+                        <button id="btn-anterior" class="btn-primario">❮ Anterior</button>
+                        <button id="btn-proximo" class="btn-primario">Próximo ❯</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="destaques-section container">
+            <h2>Destaques da Semana</h2>
+            <p>Confira os itens mais pedidos pelos nossos clientes ou acesse o catálogo completo.</p>
+            
+            <div id="galeria-destaques" class="grid-produtos"></div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Projeto Final (UP2) - Disciplina de Desenvolvimento Front-End</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

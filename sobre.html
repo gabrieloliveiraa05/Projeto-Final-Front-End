@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre - Café & Código</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header id="cabecalho">
+        <div class="container header-flex">
+            <a href="index.html" class="logo">Café & Código</a>
+            
+            <button id="btn-menu" aria-label="Abrir menu">☰</button>
+            
+            <nav id="menu-principal">
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="catalogo.html">Catálogo</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                </ul>
+            </nav>
+
+            <div class="acoes-header">
+                <button id="btn-contraste" class="btn-secundario">Alto Contraste</button>
+                <a href="carrinho.html" class="carrinho-box">
+                    🛒 Carrinho: <span id="contador-carrinho">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="sobre-section">
+            <h1>Sobre o Projeto</h1>
+            <p>Este sistema foi desenvolvido como entrega do Projeto Final (UP2), aplicando os requisitos levantados anteriormente em uma interface web responsiva e acessível.</p>
+
+            <h2>Recursos Implementados</h2>
+            <ul class="lista-sobre">
+                <li>Estruturação semântica com HTML5 (header, nav, main, section, article, footer).</li>
+                <li>Modo de Alto Contraste para acessibilidade visual.</li>
+                <li>Layout responsivo com pontos de quebra explícitos para Mobile e Desktop.</li>
+                <li>Persistência dos itens e contador do carrinho entre páginas via LocalStorage.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Projeto Final (UP2) - Disciplina de Desenvolvimento Front-End</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

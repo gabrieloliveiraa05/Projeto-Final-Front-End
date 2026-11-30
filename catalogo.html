@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo - Café & Código</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header id="cabecalho">
+        <div class="container header-flex">
+            <a href="index.html" class="logo">Café & Código</a>
+            
+            <button id="btn-menu" aria-label="Abrir menu">☰</button>
+            
+            <nav id="menu-principal">
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="catalogo.html">Catálogo</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                </ul>
+            </nav>
+
+            <div class="acoes-header">
+                <button id="btn-contraste" class="btn-secundario">Alto Contraste</button>
+                <a href="carrinho.html" class="carrinho-box">
+                    🛒 Carrinho: <span id="contador-carrinho">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="catalogo-section">
+            <h1>Nosso Catálogo</h1>
+            <p>Filtre por categoria e adicione os itens ao seu carrinho:</p>
+
+            <div class="filtros">
+                <button class="btn-filtro filtro-ativo" data-categoria="todos">Todos</button>
+                <button class="btn-filtro" data-categoria="graos">Grãos & Moídos</button>
+                <button class="btn-filtro" data-categoria="bebidas">Bebidas Prontas</button>
+                <button class="btn-filtro" data-categoria="acessorios">Acessórios</button>
+            </div>
+
+            <div id="galeria-catalogo" class="grid-produtos"></div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Projeto Final (UP2) - Disciplina de Desenvolvimento Front-End</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

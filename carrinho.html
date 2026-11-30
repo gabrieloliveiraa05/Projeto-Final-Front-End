@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Carrinho - Café & Código</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header id="cabecalho">
+        <div class="container header-flex">
+            <a href="index.html" class="logo">Café & Código</a>
+            
+            <button id="btn-menu" aria-label="Abrir menu">☰</button>
+            
+            <nav id="menu-principal">
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="catalogo.html">Catálogo</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                </ul>
+            </nav>
+
+            <div class="acoes-header">
+                <button id="btn-contraste" class="btn-secundario">Alto Contraste</button>
+                <a href="carrinho.html" class="carrinho-box">
+                    🛒 Carrinho: <span id="contador-carrinho">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="carrinho-section">
+            <h1>Meu Carrinho de Compras</h1>
+            <p>Revise os itens selecionados antes de finalizar o pedido:</p>
+
+            <div id="lista-carrinho" class="lista-carrinho"></div>
+
+            <div id="resumo-carrinho" class="resumo-carrinho">
+                <h2>Total: <span id="valor-total">R$ 0,00</span></h2>
+                <div class="botoes-carrinho">
+                    <button id="btn-limpar-carrinho" class="btn-perigo">Esvaziar Carrinho</button>
+                    <button id="btn-finalizar" class="btn-primario">Finalizar Pedido</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Projeto Final (UP2) - Disciplina de Desenvolvimento Front-End</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
